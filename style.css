@@ -1,0 +1,91 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+}
+header {
+    background: gold;
+    color:maroon;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+header nav a{
+    color:#fff
+    margin-left:20px;
+    text-decoration:none;
+}
+header nav a:hover{
+text-decoration:underline;
+}
+.hero{
+    background: url(pv) center/cover no-repeat;
+    padding: 100px 20px;
+    text-align: center;
+    color: red;
+    font-weight: bold;
+}
+.hero button{
+    padding: 10px 20px;
+    border: none;
+    background:tomato;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+.produits{
+    padding: 40px;
+    text-align: center;
+}
+.liste-produits{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card{
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,2);
+}
+.card img{
+    width: 100px;
+    border-radius: 8px;
+    
+}
+
+.card button{
+
+    background: #222;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.card button:hover{
+    background: green;
+}
+.panier {
+    position: fixed;
+    right: 20px;
+    top: 100px;
+    background: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgda(0,0,0,0.3) ;
+
+}
+footer{
+    background: red;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
